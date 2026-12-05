@@ -1,4 +1,4 @@
-# Sistem Autonom de Iluminat Stradal Inteligent (Smart Streetlight)
+# Sistem autonom de iluminat stradal inteligent (Smart Streetlight) cu deteactarea miscarii
 
 Proiect sincretic — **Sisteme cu microcontrolere și IoT industriale**
 
